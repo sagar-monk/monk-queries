@@ -9,7 +9,7 @@ WHERE
     AND COLUMN_NAME = 'cvb_offer_header_mobile_font_size'
     AND TABLE_NAME IN ('mr_funnel_theme', 'mr_funnel_theme_ext', 'mr_funnel_theme_ext2');
 
--- add new cvb fields with their default values
+-- Add new cvb fields with their default values
 ALTER TABLE `mr_funnel_theme_ext2`
 ADD COLUMN `cvb_widget_mobile_margin` VARCHAR(128) DEFAULT '0px 0px 0px 0px',
 ADD COLUMN `cvb_widget_margin` VARCHAR(128) DEFAULT '0px 0px 0px 0px',
