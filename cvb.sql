@@ -17,7 +17,7 @@ ADD COLUMN `cvb_offer_border_width` VARCHAR(128) DEFAULT '0',
 ADD COLUMN `cvb_offer_border_color` VARCHAR(128) DEFAULT 'transparent',
 ADD COLUMN `cvb_offer_header_font_family` VARCHAR(128) DEFAULT 'inherit';
 
--- debug see if source and target columns are accurate
+-- Debug see if source and target columns are accurate
 SELECT
     -- IDs for verification
     target.id,
